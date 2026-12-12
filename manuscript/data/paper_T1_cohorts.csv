@@ -1,0 +1,6 @@
+cohort,source,role,n_images,positives,prevalence,excluded_lookalike_r095,near_identical_or_sibling,teacher_pretraining_exposure
+Internal test,"RSNA + CheXpert + Kermany (USA, USA, China)","internal test, patient-level split",5289,2235,0.422575155984118,825.0,18.0,Rad-DINO: RSNA (⊂NIH) and CheXpert images in pretraining; RSNA-Pneumonia used to select its checkpoint
+VinDr-CXR (Vietnam),VinDr-CXR (Vietnam),external 1 (primary),5408,316,0.058431952662721894,211.0,0.0,no images in any teacher; Rad-DINO checkpoint selected by VinDr-CXR linear probing
+Indiana Univ. (USA),Indiana University / OpenI (USA),external 2 (replication),1694,453,0.26741440377804016,187.0,0.0,no images in A1–A4 teachers; IU-Xray is a Rad-DINO report-generation benchmark
+Case-mix negatives,"VinDr ≥2/3 radiologists: other finding, none pneumonia-like; IU: non-pneumonia findings",specificity stress test,4645,0,0.0,,,none
+COVID-19 Radiography,Kaggle composite,NOT USED — 100 % duplicates of RSNA/Kermany (S11),11537,1345,0.11658143364826211,11537.0,11537.0,RSNA⊂NIH: yes

@@ -1,0 +1,4 @@
+hypothesis,test,delta,ci_lo,ci_hi,p_one_sided,seeds,p_holm,supported,interpretation
+H5,"A5 − A4, VinDr",0.004434957955061436,-0.005612966148603987,0.013614167047838873,0.1835,3 vs 3,0.367,False,"only Rad-DINO improved VinDr beyond an in-domain teacher; because Rad-DINO's checkpoint was selected partly on VinDr, that benefit cannot be separated from the selection (state in the abstract)"
+H6,"A1 − A0, SIIM",0.007856321856360426,-0.0016654069775213082,0.016647321365931535,0.0485,3 vs 3,0.14550000000000002,False,the external benefit is cohort-dependent (significant on 1 of 3 external cohorts)
+H7,"A5 − A4, SIIM",-0.009411337427813748,-0.018469955108879738,-0.001505850528413734,0.9915,3 vs 3,0.9915,False,the multi-site teacher did not help on the third cohort

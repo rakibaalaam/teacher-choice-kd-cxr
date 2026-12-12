@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# The protocol documents are hashed in Table I of the paper: keep them byte-for-byte on every platform
+docs/Q1_REDESIGN.md -text
+docs/PHASE3_PREREG.md -text
+docs/PHASE4_PREREG.md -text
+docs/PHASE5_PREREG.md -text
+docs/SHA256SUMS.txt -text

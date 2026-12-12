@@ -1,0 +1,5 @@
+comparison,n_query,lookalike_r095,r_097,near_identical_r099,max_r
+"VinDr (all 15,000) vs our data",15000,472,1,0,0.97216797
+IU frontal vs our data,3720,381,13,0,0.9760742
+internal test vs train+val,6114,812,39,1,1.0
+COVID-19 Radiography vs our data (S11: verified duplicates),11537,11537,11537,11537,1.0

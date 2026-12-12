@@ -1,0 +1,16 @@
+# Analysis, figures, and manuscript build (versions used for the published numbers, Python 3.10)
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.3
+scikit-learn==1.7.0
+statsmodels==0.14.6
+matplotlib==3.10.3
+seaborn==0.13.2
+pillow==11.2.1
+python-docx==1.2.0
+nbformat==5.10.4
+# Processor benchmark (CPU build of PyTorch)
+torch==2.12.1
+timm==0.9.16
+# The training notebook installs its own packages at run time (timm, open_clip_torch, torchxrayvision,
+# transformers, pydicom, kaggle); their versions were not recorded (Supplementary Table S3).

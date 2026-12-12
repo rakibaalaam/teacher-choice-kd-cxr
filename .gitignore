@@ -1,0 +1,21 @@
+# credentials: never commit
+kaggle.json
+*.env
+.env*
+
+# images, checkpoints, and regenerated restricted files
+*.dcm
+*.pt
+*.pth
+*.ckpt
+*.onnx
+manuscript/raw/*
+!manuscript/raw/registry.json
+manuscript/build/Access-Template-2024.docx
+manuscript/build/render/
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Teacher Choice in Knowledge Distillation for Compact Pneumonia Detectors: code, protocols, and predictions"
+type: software
+license: MIT
+repository-code: "https://github.com/rakibaalaam/teacher-choice-kd-cxr"
+date-released: 2026-10-31
+authors:
+  - family-names: Alam
+    given-names: Rakibul
+    affiliation: Multimedia University
+  - family-names: Sayeed
+    given-names: Md. Shohel
+    affiliation: Multimedia University
+  - family-names: Abdul Razak
+    given-names: Siti Fatimah Binti
+    affiliation: Multimedia University
+preferred-citation:
+  type: article
+  title: "Teacher Choice in Knowledge Distillation for Compact Pneumonia Detectors: A Prespecified Multi-Cohort Evaluation"
+  journal: 
+  year: 2026
+  notes: "Submitted"
+  authors:
+    - family-names: Alam
+      given-names: Rakibul
+    - family-names: Sayeed
+      given-names: Md. Shohel
+    - family-names: Abdul Razak
+      given-names: Siti Fatimah Binti

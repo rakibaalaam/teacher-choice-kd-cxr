@@ -1,0 +1,18 @@
+threads 1 {'Student (deployed)': 18.3, 'ResNet-18': 54.7, 'ResNet-50': 108.5, 'DenseNet-121': 88.5, 'MobileNetV2': 17.9, 'MobileNetV3-Large': 14.6, 'EfficientNet-B0': 27.2, 'EfficientNetV2-S': 95.7, 'ViT-Tiny': 31.4, 'DeiT-Tiny': 31.2, 'Swin-Tiny': 158.8, 'ConvNeXt-Tiny': 111.9, 'Rad-DINO (teacher)': 477.5, 'BiomedCLIP (teacher)': 355.0, 'DINOv2-S (teacher)': 131.4}
+threads 4 {'Student (deployed)': 14.4, 'ResNet-18': 23.5, 'ResNet-50': 52.0, 'DenseNet-121': 54.8, 'MobileNetV2': 15.5, 'MobileNetV3-Large': 14.0, 'EfficientNet-B0': 20.3, 'EfficientNetV2-S': 52.5, 'ViT-Tiny': 14.4, 'DeiT-Tiny': 14.6, 'Swin-Tiny': 74.4, 'ConvNeXt-Tiny': 46.6, 'Rad-DINO (teacher)': 171.9, 'BiomedCLIP (teacher)': 131.1, 'DINOv2-S (teacher)': 50.8}
+               model  params_M  ms_1t   ms_1t_iqr  ms_4t   ms_4t_iqr  working_memory_MB  weights_fp32_MB                                                 cpu      torch
+  Student (deployed)      2.44  18.30   18.1–18.7  14.35   13.9–15.4             116.21             9.32 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+           ResNet-18     11.18  54.74   53.4–56.4  23.53   23.0–27.2             152.74            42.64 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+           ResNet-50     23.51 108.46 107.1–112.7  52.02   51.3–55.2             208.55            89.69 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+        DenseNet-121      6.96  88.46   86.6–90.6  54.76   52.6–59.1             146.68            26.53 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+         MobileNetV2      2.23  17.89   17.7–18.5  15.49   14.9–17.1             130.06             8.49 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+   MobileNetV3-Large      4.20  14.58   14.4–14.9  13.97   13.4–15.2             128.27            16.04 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+     EfficientNet-B0      4.01  27.24   26.9–27.7  20.26   19.5–21.1             135.91            15.30 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+    EfficientNetV2-S     20.18  95.66   93.9–98.0  52.54   51.4–58.3             193.95            76.98 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+            ViT-Tiny      5.52  31.44   31.0–32.4  14.40   13.9–14.7             124.06            21.08 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+           DeiT-Tiny      5.52  31.22   30.8–32.5  14.58   14.0–15.4             124.29            21.08 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+           Swin-Tiny     27.52 158.82 156.3–162.3  74.38   72.1–81.2             233.57           104.98 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+       ConvNeXt-Tiny     27.82 111.89 109.5–114.8  46.56   45.5–50.1             227.04           106.13 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+  Rad-DINO (teacher)     85.72 477.46 467.2–492.4 171.91 168.6–177.9             439.13           327.01 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+BiomedCLIP (teacher)     85.80 355.04 348.4–366.0 131.11 126.9–138.5             439.08           327.30 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu
+  DINOv2-S (teacher)     21.63 131.42 127.8–135.3  50.85   49.3–53.4             188.11            82.51 Intel64 Family 6 Model 165 Stepping 2, GenuineIntel 2.12.1+cpu

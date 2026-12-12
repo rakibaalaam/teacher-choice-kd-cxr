@@ -1,0 +1,101 @@
+arm,run,cohort,auc
+A0 no KD,p3_nokd_s0,internal,0.9630458605650125
+A0 no KD,p3_nokd_s0,vindr,0.9323600808416279
+A0 no KD,p3_nokd_s0,iu,0.8908085233549103
+A0 no KD,p3_nokd_s0,iu_strict,0.9113931417315785
+A0 no KD,p3_nokd_s1,internal,0.9636922421029962
+A0 no KD,p3_nokd_s1,vindr,0.9382606869052472
+A0 no KD,p3_nokd_s1,iu,0.8807947019867549
+A0 no KD,p3_nokd_s1,iu_strict,0.9089354463246486
+A0 no KD,p3_nokd_s2,internal,0.9650644110705291
+A0 no KD,p3_nokd_s2,vindr,0.9395713802738472
+A0 no KD,p3_nokd_s2,iu,0.8808338358476839
+A0 no KD,p3_nokd_s2,iu_strict,0.9064329841525651
+A0 no KD,p3_nokd_s3,internal,0.9647963795601617
+A0 no KD,p3_nokd_s3,vindr,0.9349012971451868
+A0 no KD,p3_nokd_s3,iu,0.8932801824349444
+A0 no KD,p3_nokd_s3,iu_strict,0.916595039842421
+A0 no KD,p3_nokd_s4,internal,0.9662702964828465
+A0 no KD,p3_nokd_s4,vindr,0.9401303981425319
+A0 no KD,p3_nokd_s4,iu,0.8879321845766339
+A0 no KD,p3_nokd_s4,iu_strict,0.902672575879667
+A1 Rad-DINO,abl_pretrained_stem,internal,0.9694419904800833
+A1 Rad-DINO,abl_pretrained_stem,vindr,0.9615579663309037
+A1 Rad-DINO,abl_pretrained_stem,iu,0.8845302068936075
+A1 Rad-DINO,abl_pretrained_stem,iu_strict,0.9114468618497628
+A1 Rad-DINO,final_seed1,internal,0.9690758736479389
+A1 Rad-DINO,final_seed1,vindr,0.951983192796842
+A1 Rad-DINO,final_seed1,iu,0.8956958089413757
+A1 Rad-DINO,final_seed1,iu_strict,0.9127316680096696
+A1 Rad-DINO,final_seed2,internal,0.9671978950113468
+A1 Rad-DINO,final_seed2,vindr,0.9631971098869411
+A1 Rad-DINO,final_seed2,iu,0.9012394761043309
+A1 Rad-DINO,final_seed2,iu_strict,0.9203017279971349
+A1 Rad-DINO,final_seed3,internal,0.9653829136688012
+A1 Rad-DINO,final_seed3,vindr,0.9443682445533823
+A1 Rad-DINO,final_seed3,iu,0.8725899322806325
+A1 Rad-DINO,final_seed3,iu_strict,0.9078879040200555
+A1 Rad-DINO,final_seed4,internal,0.9670373984168633
+A1 Rad-DINO,final_seed4,vindr,0.949090842423459
+A1 Rad-DINO,final_seed4,iu,0.8993975164228805
+A1 Rad-DINO,final_seed4,iu_strict,0.9201047542304593
+A2 BiomedCLIP,p3_biomedclip_s0,internal,0.9680683564592004
+A2 BiomedCLIP,p3_biomedclip_s0,vindr,0.9443990076267563
+A2 BiomedCLIP,p3_biomedclip_s0,iu,0.8922689278923036
+A2 BiomedCLIP,p3_biomedclip_s0,iu_strict,0.9229631121855135
+A2 BiomedCLIP,p3_biomedclip_s1,internal,0.9668008655535192
+A2 BiomedCLIP,p3_biomedclip_s1,vindr,0.9486682385872105
+A2 BiomedCLIP,p3_biomedclip_s1,iu,0.895548167556962
+A2 BiomedCLIP,p3_biomedclip_s1,iu_strict,0.9124272540066255
+A2 BiomedCLIP,p3_biomedclip_s2,internal,0.9680341474634799
+A2 BiomedCLIP,p3_biomedclip_s2,vindr,0.9489506995336442
+A2 BiomedCLIP,p3_biomedclip_s2,iu,0.8916552378004635
+A2 BiomedCLIP,p3_biomedclip_s2,iu_strict,0.9172352045841168
+A3 DINOv2-S,p3_dinov2s_s0,internal,0.9656557798552234
+A3 DINOv2-S,p3_dinov2s_s0,vindr,0.9476148363777382
+A3 DINOv2-S,p3_dinov2s_s0,iu,0.8862218569728536
+A3 DINOv2-S,p3_dinov2s_s0,iu_strict,0.9175687169845107
+A3 DINOv2-S,p3_dinov2s_s1,internal,0.9656113887387209
+A3 DINOv2-S,p3_dinov2s_s1,vindr,0.9345097671204272
+A3 DINOv2-S,p3_dinov2s_s1,iu,0.8822737840486825
+A3 DINOv2-S,p3_dinov2s_s1,iu_strict,0.9005730145939654
+A3 DINOv2-S,p3_dinov2s_s2,internal,0.967827501688474
+A3 DINOv2-S,p3_dinov2s_s2,vindr,0.9542873159187407
+A3 DINOv2-S,p3_dinov2s_s2,iu,0.8975955800082893
+A3 DINOv2-S,p3_dinov2s_s2,iu_strict,0.9225736413286776
+A4 DenseNet121 (in-domain),p4_dnteacher_s0,internal,0.9679905621263198
+A4 DenseNet121 (in-domain),p4_dnteacher_s0,vindr,0.9459797324171945
+A4 DenseNet121 (in-domain),p4_dnteacher_s0,iu,0.890837873750607
+A4 DenseNet121 (in-domain),p4_dnteacher_s0,iu_strict,0.913512848061599
+A4 DenseNet121 (in-domain),p4_dnteacher_s1,internal,0.9685053086208134
+A4 DenseNet121 (in-domain),p4_dnteacher_s1,vindr,0.9422387562520509
+A4 DenseNet121 (in-domain),p4_dnteacher_s1,iu,0.8919941014598709
+A4 DenseNet121 (in-domain),p4_dnteacher_s1,iu_strict,0.9100568537917451
+A4 DenseNet121 (in-domain),p4_dnteacher_s2,internal,0.9681430009273788
+A4 DenseNet121 (in-domain),p4_dnteacher_s2,vindr,0.9433076953672676
+A4 DenseNet121 (in-domain),p4_dnteacher_s2,iu,0.8951852899374392
+A4 DenseNet121 (in-domain),p4_dnteacher_s2,iu_strict,0.9231712776434775
+scratch no KD,abl_no_distill,internal,0.9529744245636705
+scratch no KD,abl_no_distill,vindr,0.9059858726023448
+scratch no KD,abl_no_distill,iu,0.8536144567597519
+scratch no KD,abl_no_distill,iu_strict,0.8633785477661384
+scratch no KD,p3_scratch_nokd_s1,internal,0.9493602112020909
+scratch no KD,p3_scratch_nokd_s1,vindr,0.9090680839639246
+scratch no KD,p3_scratch_nokd_s1,iu,0.8449027256734137
+scratch no KD,p3_scratch_nokd_s1,iu_strict,0.866261527442027
+scratch no KD,p3_scratch_nokd_s2,internal,0.9470106318921604
+scratch no KD,p3_scratch_nokd_s2,vindr,0.8905310017202462
+scratch no KD,p3_scratch_nokd_s2,iu,0.8408568180969204
+scratch no KD,p3_scratch_nokd_s2,iu_strict,0.8602314441758439
+scratch Rad-DINO KD,anadistw_full,internal,0.9651461610474545
+scratch Rad-DINO KD,anadistw_full,vindr,0.9364133488122346
+scratch Rad-DINO KD,anadistw_full,iu,0.8960773640854328
+scratch Rad-DINO KD,anadistw_full,iu_strict,0.9199212104933298
+scratch Rad-DINO KD,anadistw_seed1,internal,0.9600064608852731
+scratch Rad-DINO KD,anadistw_seed1,vindr,0.9293869385583741
+scratch Rad-DINO KD,anadistw_seed1,iu,0.859065625705966
+scratch Rad-DINO KD,anadistw_seed1,iu_strict,0.8811039484286866
+scratch Rad-DINO KD,anadistw_seed2,internal,0.9647590206997387
+scratch Rad-DINO KD,anadistw_seed2,vindr,0.9468973420704605
+scratch Rad-DINO KD,anadistw_seed2,iu,0.877407844204542
+scratch Rad-DINO KD,anadistw_seed2,iu_strict,0.9055577938938132

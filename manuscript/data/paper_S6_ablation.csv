@@ -1,0 +1,33 @@
+cohort,variant,components,auc,ci,delta_vs_full,delong_p,p_holm
+internal,anadistw_full,"spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.9651461610474545,0.9600–0.9700,0.0,1.0,
+internal,abl_spatial_only,"spatial, no wavelet, distillation, lung gate, FAA, scratch stem",0.968138752272664,0.9630–0.9727,0.002992591225209562,0.014399517969468256,0.04319855390840477
+internal,abl_wavelet_only,"no spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.9629560527946626,0.9575–0.9677,-0.002190108252792089,0.0728169958830791,0.1456339917661582
+internal,abl_no_distill,"spatial, wavelet, no distillation, no lung gate, FAA, scratch stem",0.9529744245636705,0.9471–0.9586,-0.012171736483784001,1.1178391545740851e-11,6.707034927444511e-11
+internal,abl_ungated_distill,"spatial, wavelet, distillation, no lung gate, FAA, scratch stem",0.9646577855132594,0.9595–0.9695,-0.0004883755341950069,0.6984987547574795,0.6984987547574795
+internal,abl_no_faa,"spatial, wavelet, distillation, lung gate, no FAA, scratch stem",0.9605083149102874,0.9549–0.9658,-0.004637846137167112,0.0008886983199047904,0.004443491599523952
+internal,abl_backbone_only,"spatial, wavelet, no distillation, no lung gate, no FAA, scratch stem",0.9515163302171649,0.9457–0.9569,-0.01362983083028979,3.006483950684924e-13,2.1045387654794467e-12
+internal,abl_pretrained_stem,"spatial, wavelet, distillation, lung gate, FAA, ImageNet stem",0.9694419904800833,0.9646–0.9743,0.004295829432628739,0.0017605660016619673,0.007042264006647869
+vindr,anadistw_full,"spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.9364133488122346,0.9213–0.9531,0.0,1.0,
+vindr,abl_spatial_only,"spatial, no wavelet, distillation, lung gate, FAA, scratch stem",0.9526630877922181,0.9403–0.9673,0.016249738979983497,0.006197953823942726,0.024791815295770903
+vindr,abl_wavelet_only,"no spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.9470452534131475,0.9326–0.9621,0.01063190460091279,0.04304176110368374,0.12912528331105122
+vindr,abl_no_distill,"spatial, wavelet, no distillation, no lung gate, FAA, scratch stem",0.9059858726023448,0.8881–0.9254,-0.030427476209889948,7.609592937329879e-05,0.00038047964686649394
+vindr,abl_ungated_distill,"spatial, wavelet, distillation, no lung gate, FAA, scratch stem",0.9301563261308381,0.9133–0.9482,-0.006257022681396496,0.27027507000264106,0.5405501400052821
+vindr,abl_no_faa,"spatial, wavelet, distillation, lung gate, no FAA, scratch stem",0.9319430702914475,0.9177–0.9466,-0.004470278520787185,0.4121200754361882,0.5405501400052821
+vindr,abl_backbone_only,"spatial, wavelet, no distillation, no lung gate, no FAA, scratch stem",0.9007288051746597,0.8820–0.9208,-0.035684543637575006,1.4786790376586367e-06,1.0350753263610457e-05
+vindr,abl_pretrained_stem,"spatial, wavelet, distillation, lung gate, FAA, ImageNet stem",0.9615579663309037,0.9517–0.9723,0.025144617518669143,8.936198577780274e-06,5.3617191466681646e-05
+iu,anadistw_full,"spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.8960773640854328,0.8788–0.9145,0.0,1.0,
+iu,abl_spatial_only,"spatial, no wavelet, distillation, lung gate, FAA, scratch stem",0.894053965594221,0.8769–0.9135,-0.002023398491211692,0.7488804620934602,0.7488804620934602
+iu,abl_wavelet_only,"no spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.8797327513060926,0.8618–0.9027,-0.016344612779340184,0.011057893631475801,0.044231574525903206
+iu,abl_no_distill,"spatial, wavelet, no distillation, no lung gate, FAA, scratch stem",0.8536144567597519,0.8326–0.8774,-0.04246290732568092,1.1625872693432626e-06,6.975523616059576e-06
+iu,abl_ungated_distill,"spatial, wavelet, distillation, no lung gate, FAA, scratch stem",0.8742815823598785,0.8524–0.8959,-0.021795781725554186,0.004238502760969931,0.021192513804849655
+iu,abl_no_faa,"spatial, wavelet, distillation, lung gate, no FAA, scratch stem",0.8887121935774219,0.8719–0.9092,-0.0073651705080107766,0.24810830311724708,0.49621660623449415
+iu,abl_backbone_only,"spatial, wavelet, no distillation, no lung gate, no FAA, scratch stem",0.8524902476639753,0.8306–0.8753,-0.043587116421457406,2.242615693148764e-07,1.5698309852041348e-06
+iu,abl_pretrained_stem,"spatial, wavelet, distillation, lung gate, FAA, ImageNet stem",0.8845302068936075,0.8656–0.9059,-0.011547157191825308,0.16354107554831554,0.4906232266449466
+siim,anadistw_full,"spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.8500003382556631,0.8395–0.8610,0.0,1.0,
+siim,abl_spatial_only,"spatial, no wavelet, distillation, lung gate, FAA, scratch stem",0.8514904797317207,0.8405–0.8624,0.0014901414760575271,0.5917917967240136,1.0
+siim,abl_wavelet_only,"no spatial, wavelet, distillation, lung gate, FAA, scratch stem",0.8411756238436667,0.8301–0.8518,-0.008824714411996504,0.0006772342451011326,0.002031702735303398
+siim,abl_no_distill,"spatial, wavelet, no distillation, no lung gate, FAA, scratch stem",0.8059049541676104,0.7941–0.8189,-0.04409538408805269,0.0,0.0
+siim,abl_ungated_distill,"spatial, wavelet, distillation, no lung gate, FAA, scratch stem",0.8490217771501535,0.8377–0.8605,-0.0009785611055095345,0.7120705092620008,1.0
+siim,abl_no_faa,"spatial, wavelet, distillation, lung gate, no FAA, scratch stem",0.8284226963035421,0.8162–0.8411,-0.021577641952120863,2.2079671424535263e-11,8.831868569814105e-11
+siim,abl_backbone_only,"spatial, wavelet, no distillation, no lung gate, no FAA, scratch stem",0.8084729410503064,0.7957–0.8216,-0.041527397205356587,0.0,0.0
+siim,abl_pretrained_stem,"spatial, wavelet, distillation, lung gate, FAA, ImageNet stem",0.8721520125961397,0.8632–0.8815,0.022151674340476712,5.1736392947532295e-14,2.5868196473766147e-13

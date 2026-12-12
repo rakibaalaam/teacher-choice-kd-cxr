@@ -1,0 +1,6 @@
+teacher,pretraining,our_training_data,vindr,iu,siim
+"A1 Rad-DINO (ViT-B/14, self-supervised)","MIMIC-CXR, CheXpert, NIH-CXR (contains RSNA), PadChest, BRAX",CheXpert and RSNA images (no labels),no images; checkpoint selected by linear probing incl. VinDr-CXR,no images; IU-Xray used as a report-generation benchmark,no images; PadChest shares the BIMCV health system
+"A2 BiomedCLIP (ViT-B/16, image-text)",PMC-15M figure-caption pairs (PubMed Central),unknown (figures in papers),unknown,unknown,unknown
+"A3 DINOv2-S (ViT-S/14, natural images)",LVD-142M curated web images,unlikely,unlikely,unlikely,unlikely
+"A4 DenseNet121, in-domain","ImageNet, then fine-tuned on our training split only","yes (training split, labels)",none,none,none
+"A5 DenseNet121, TorchXRayVision ""all""","NIH, PadChest, CheXpert, MIMIC-CXR (2 label sets), Google-NIH, OpenI, RSNA (supervised)",CheXpert and RSNA images with labels,none,yes: OpenI = IU (labels) — IU excluded for A5,no images; PadChest shares the BIMCV health system
